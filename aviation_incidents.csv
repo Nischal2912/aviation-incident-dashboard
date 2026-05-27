@@ -1,0 +1,26 @@
+id,date,location,operator,aircraftType,severity,fatalities,occupants,phase,summary,continent
+1,2024-03-12,"Miami, USA",Amerijet International,Boeing 767,Incident,0,3,Takeoff,Engine failure shortly after departure. Safely returned to airport.,North America
+2,2023-11-20,"Amazon Rainforest, Brazil",Private,Cessna 208 Caravan,Fatal,12,12,En Route,Loss of control due to severe weather. No survivors found.,South America
+3,2023-08-04,"Mumbai, India",Air India Express,Boeing 737-800,Incident,0,184,Landing,Tail strike during go-around attempt. Significant damage but no injuries.,Asia
+4,2022-05-30,"Kathmandu, Nepal",Tara Air,DHC-6 Twin Otter,Fatal,22,22,Approach,Controlled flight into terrain (CFIT) in mountainous conditions.,Asia
+5,2022-01-09,"Tehran, Iran",Caspian Airlines,Boeing 737-400,Non-Fatal,0,126,Landing,Runway excursion due to landing gear collapse. Successful evacuation.,Asia
+6,2021-11-17,Mediterranean Sea,Royal Air Force,F-35B Lightning II,Incident,0,1,Takeoff,Aircraft crashed during launch from carrier due to intake cover blockage. Pilot ejected.,Europe
+7,2020-08-07,"Kozhikode, India",Air India Express,Boeing 737,Fatal,21,190,Landing,Overshot runway during heavy rain and fell into a gorge.,Asia
+8,2020-01-08,"Tehran, Iran",Ukraine International Airlines,Boeing 737-800,Fatal,176,176,Climb,Shot down by surface-to-air missile shortly after takeoff.,Asia
+9,2019-03-10,"Bishoftu, Ethiopia",Ethiopian Airlines,Boeing 737 MAX 8,Fatal,157,157,Climb,Uncommanded nose-down input due to MCAS software failure.,Africa
+10,2018-10-29,"Java Sea, Indonesia",Lion Air,Boeing 737 MAX 8,Fatal,189,189,Climb,Loss of control due to faulty sensor and MCAS activation.,Asia
+11,2018-05-18,"Havana, Cuba",Cubana de Aviación,Boeing 737-200,Fatal,112,113,Takeoff,Stalled during initial climb due to excessive rotation.,North America
+12,2017-01-16,"Bishkek, Kyrgyzstan",ACT Airlines,Boeing 747-400F,Fatal,39,4,Landing,Missed approach in fog crashed into residential area.,Asia
+13,2016-11-28,"La Unión, Colombia",LaMia,Avro RJ85,Fatal,71,77,Approach,Fuel exhaustion leading to total engine failure.,South America
+14,2015-03-24,"French Alps, France",Germanwings,Airbus A320,Fatal,150,150,En Route,Intentional crash by co-pilot.,Europe
+15,2014-03-08,Indian Ocean,Malaysia Airlines,Boeing 777,Fatal,239,239,En Route,Disappeared from radar; wreckage suspected in Southern Indian Ocean.,Oceania
+16,2014-07-17,"Hrabove, Ukraine",Malaysia Airlines,Boeing 777,Fatal,298,298,En Route,Shot down by Buk surface-to-air missile over conflict zone.,Europe
+17,2013-07-06,"San Francisco, USA",Asiana Airlines,Boeing 777-200ER,Fatal,3,307,Landing,Struck seawall during approach due to pilot error in energy management.,North America
+18,2012-06-03,"Lagos, Nigeria",Dana Air,McDonnell Douglas MD-83,Fatal,163,153,Approach,Dual engine failure and crashed into residential buildings.,Africa
+19,2011-09-07,"Yaroslavl, Russia",Yak Service,Yakovlev Yak-42,Fatal,44,45,Takeoff,Crashed shortly after takeoff due to pilot applying brakes during rotation.,Europe
+20,2009-06-01,Atlantic Ocean,Air France,Airbus A330,Fatal,228,228,En Route,Pitot tube icing led to incorrect airspeed readings and pilot-induced stall.,Europe
+21,2009-01-15,"New York, USA",US Airways,Airbus A320,Non-Fatal,0,155,Climb,Bird strike in both engines; successful ditching in Hudson River.,North America
+22,2008-08-20,"Madrid, Spain",Spanair,McDonnell Douglas MD-82,Fatal,154,172,Takeoff,Failed to deploy flaps/slats for takeoff; take-off warning system failed.,Europe
+23,2007-07-17,"São Paulo, Brazil",TAM Airlines,Airbus A320,Fatal,199,187,Landing,Overran runway and struck warehouse due to mismatched thrust lever positions.,South America
+24,2005-08-14,"Grammatiko, Greece",Helios Airways,Boeing 737-300,Fatal,121,121,En Route,Gradual decompression led to crew incapacitation (hypoxia). Fuel exhaustion.,Europe
+25,2001-11-12,"Queens, USA",American Airlines,Airbus A300,Fatal,265,260,Climb,Vertical stabilizer separation due to pilot over-use of rudder in wake turbulence.,North America
